@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "时间线历史记录",
+  "version": "1.0.0",
+  "description": "在 Chrome 侧边栏按时间线浏览、搜索和管理历史记录",
+  "permissions": [
+    "history",
+    "sidePanel",
+    "favicon"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "action": {
+    "default_title": "时间线历史记录",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
